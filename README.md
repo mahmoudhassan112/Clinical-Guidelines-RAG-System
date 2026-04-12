@@ -33,3 +33,10 @@ clinical-guidelines-rag/
 │── webpage/
 │── main.py
 ```
+
+## Clone the repository
+
+```text
+git clone https://github.com/yourusername/clinical-guidelines-rag.git
+cd clinical-guidelines-rag
+```

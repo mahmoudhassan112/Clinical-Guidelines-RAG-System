@@ -3,15 +3,14 @@ from ingestion.clean_document import clean_document_text
 from ingestion.load_documents import load_pdfs_from_directory
 from ingestion.split_document import split_document
 from collections import defaultdict
-import os
-import  pdb
+
 
 
 # Create test class for ingestion
 class TestIngestion:
     @pytest.fixture(scope = "class")
     def load_documents(self):
-        
+
         html_docs = load_pdfs_from_directory("data/HTML FILES", "HTML FILES")
         pdf_docs = load_pdfs_from_directory("data/PDF FILES", "PDF FILES")
 

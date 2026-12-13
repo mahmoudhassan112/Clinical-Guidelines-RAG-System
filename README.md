@@ -31,7 +31,7 @@ Clinical-Guidelines-RAG-System/
 │   └── test_ingestion.py
 ├── data/
 ├── scripts/
-├── pytest.ini        # pythonpath = src
+├── pytest.ini 
 ├── requirements.txt
 ├── .gitignore
 └── README.md

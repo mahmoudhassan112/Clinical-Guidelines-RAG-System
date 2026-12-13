@@ -21,7 +21,6 @@ This project enables users to ask medical or clinical questions and receive grou
 ```text
 Clinical-Guidelines-RAG-System/
 ├── src/
-│   ├── api/
 │   ├── chains/
 │   ├── hybrid_search/
 │   ├── ingestion/
@@ -32,7 +31,6 @@ Clinical-Guidelines-RAG-System/
 │   └── test_ingestion.py
 ├── data/
 ├── scripts/
-├── webpage/
 ├── pytest.ini        # pythonpath = src
 ├── requirements.txt
 ├── .gitignore

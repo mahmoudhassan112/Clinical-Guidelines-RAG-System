@@ -19,19 +19,24 @@ This project enables users to ask medical or clinical questions and receive grou
 ## Project Structure
 
 ```text
-clinical-guidelines-rag/
-│── api/
-│── chains/
-│── data/
-│── evaluation/
-│── hybrid_search/
-│── ingestion/
-│── medical_guidelines/
-│── prompts/
-│── retrievers/
-│── scripts/
-│── webpage/
-│── main.py
+Clinical-Guidelines-RAG-System/
+├── src/
+│   ├── api/
+│   ├── chains/
+│   ├── hybrid_search/
+│   ├── ingestion/
+│   ├── prompts/
+│   ├── retrievers/
+│   └── main.py
+├── tests/
+│   └── test_ingestion.py
+├── data/
+├── scripts/
+├── webpage/
+├── pytest.ini        # pythonpath = src
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
 
 ## Clone the repository

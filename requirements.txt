@@ -24,3 +24,4 @@ torch>=2.2.0
 unstructured>=0.15.0
 fonttools>=4.50.0
 pytest-cov>=5.0.0
+black>=24.0.0

@@ -17,4 +17,7 @@ ruff-lint:
 test:
 	pytest -vv --cov=src --cov-report=term-missing tests
 
-all: install format lint test
+typecheck:
+	mypy --ignore-missing-imports --explicit-package-bases src
+
+all: install format lint test typecheck

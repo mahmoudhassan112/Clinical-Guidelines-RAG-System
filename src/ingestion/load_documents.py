@@ -5,7 +5,7 @@ from langchain_community.document_loaders import UnstructuredHTMLLoader
 
 
 # function to load PDFs from a directory
-def load_pdfs_from_directory(directory_path, source):
+def load_pdfs_from_directory(directory_path:str, sourc:str)->list:
     pdf_texts = []
     documents = []
     # iterate through all files in the directory

@@ -27,6 +27,7 @@ jobs:
 
       - name: Check for linting
         run: make lint
-
+      - name: Validate types of parameters
+        run: make typecheck
       - name: Check for testing
         run: make test

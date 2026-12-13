@@ -14,8 +14,8 @@ This project enables users to ask medical or clinical questions and receive grou
 - Modular retriever and chain architecture
 - Evaluation pipeline
 - API support
-- Extendable project structure\n
-[![CI](https://github.com/mahmoudhassan112/Clinical-Guidelines-RAG-System/actions/workflows/CI.yml/badge.svg)](https://github.com/mahmoudhassan112/Clinical-Guidelines-RAG-System/actions/workflows/CI.yml)\n
+- Extendable project structure<br>
+[![CI](https://github.com/mahmoudhassan112/Clinical-Guidelines-RAG-System/actions/workflows/CI.yml/badge.svg)](https://github.com/mahmoudhassan112/Clinical-Guidelines-RAG-System/actions/workflows/CI.yml)<br>
 ## Project Structure
 
 ```text

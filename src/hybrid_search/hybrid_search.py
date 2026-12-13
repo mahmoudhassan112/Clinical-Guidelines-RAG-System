@@ -1,10 +1,11 @@
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
+
 # from langchain_community.retrievers import BM25Retriever
 # from main import split_final_document as documents
 import pickle
 
-embeddings =HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 # bm25_retriever = BM25Retriever.from_documents(
 #     documents,
 #     k=3,
@@ -22,8 +23,7 @@ with open("bm25_retriever.pkl", "rb") as f:
 # )
 
 vectorstore = Chroma(
-    persist_directory="medical_guidelines",
-    embedding_function=embeddings
+    persist_directory="medical_guidelines", embedding_function=embeddings
 )
 # from chromadb.config import Settings
 
@@ -31,9 +31,10 @@ vectorstore = Chroma(
 # print(vectorstore._collection.count())  # shows number of vectors
 
 vector_retriever = vectorstore.as_retriever(
-    search_type="similarity",
-    search_kwargs={"k": 3}
+    search_type="similarity", search_kwargs={"k": 3}
 )
+
+
 def hybrid_search(query: str, k: int = 5):
     bm25_docs = bm25_retriever.invoke(query)
     vector_docs = vector_retriever.invoke(query)

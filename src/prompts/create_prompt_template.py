@@ -1,6 +1,7 @@
 # import nessesary libraries
 from langchain_core.prompts import PromptTemplate
 
+
 # function to create a prompt template for question answering
 def create_prompt_template():
     # Define the template string with placeholders for context and question
@@ -16,12 +17,11 @@ def create_prompt_template():
     {query}
 
     Answer:"""
-    
+
     # Create a PromptTemplate object using the defined template
     prompt_template = PromptTemplate(
-        input_variables=["context", "query"],
-        template=template
+        input_variables=["context", "query"], template=template
     )
-    
+
     # Return the created prompt template
     return prompt_template

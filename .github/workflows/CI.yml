@@ -14,16 +14,6 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-<<<<<<< HEAD
-        - name: Install Dependencies
-          run: make install
-        - name: Check for formating
-          run: make format
-        - name: Check for linting
-          run: make lint
-        - name: Check for testing
-          run: make test
-=======
       - name: Setup Python 3.11
         uses: actions/setup-python@v5
         with:
@@ -44,8 +34,3 @@ jobs:
 
       - name: Check for testing
         run: make test
->>>>>>> ddd3583 (add python version)
-          
-            
-
-    

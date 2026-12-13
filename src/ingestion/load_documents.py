@@ -21,11 +21,11 @@ def load_pdfs_from_directory(directory_path:str, source:str)->list:
         file_path = os.path.join(directory_path, filename)
         if filename.endswith(".pdf"):
             # load the PDF using PyPDFLoader
-            loader = PyPDFLoader(file_path)
-            documents = loader.load()
+            pdf_loader = PyPDFLoader(file_path)
+            documents = pdf_loader.load()
         elif filename.endswith(".html"):
-            loader = UnstructuredHTMLLoader(file_path)
-            documents = loader.load()
+            html_loader = UnstructuredHTMLLoader(file_path)
+            documents = html_loader.load()
         # add metadata to each document
         for doc in documents:
             if not doc.page_content or not doc.page_content.strip():

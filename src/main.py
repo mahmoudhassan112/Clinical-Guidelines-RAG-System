@@ -2,7 +2,6 @@
 from ingestion.load_documents import load_pdfs_from_directory
 from ingestion.clean_document import clean_document_text
 from ingestion.split_document import split_document
-from retrievers.embeddings import create_and_store_in_db
 
 # spceify HTML FILES directory and load documents
 HTML_FILES_path = "data/HTML FILES"

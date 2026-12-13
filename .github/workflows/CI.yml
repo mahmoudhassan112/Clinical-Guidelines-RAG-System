@@ -22,10 +22,6 @@ jobs:
 
       - name: Install Dependencies
         run: make install
-
-      - name: Install Azure Dependencies
-        run: make install-azure
-
       - name: Check for formatting
         run: make format
 
